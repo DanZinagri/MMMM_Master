@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
 
-	<!-- Split from 1.6/Mods/AlphaGenes/Patches/AlphaGenes.xml: the operations that also need Big and Small - Genes & More and Vanilla Races Expanded - Sanguophage. -->
+	<!-- Split from 1.7/Mods/AlphaGenes/Patches/AlphaGenes.xml: the operations that also need Big and Small - Genes & More and Vanilla Races Expanded - Sanguophage. -->
+	<!-- RimWorld 1.7.5026+ applies patch files in file-name order, not loadFolders order: this file must sort before AlphaGenes_BSGenesAndMore.xml, whose swap for every xenotype would otherwise take the Malachai first. -->
 
 	<!--
 		B&S Genes & More + VRE Sanguophage: the Malachai (Alpha Genes' sanguophage xenotype) takes B&S's large frame

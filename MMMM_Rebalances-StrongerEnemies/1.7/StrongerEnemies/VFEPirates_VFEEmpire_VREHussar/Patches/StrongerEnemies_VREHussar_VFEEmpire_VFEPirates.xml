@@ -2,6 +2,7 @@
 <Patch>
 
 	<!-- Split from 1.7/Patches/StrongerEnemies.xml: the operations that also need Vanilla Factions Expanded - Pirates and Vanilla Factions Expanded - Empire and Vanilla Races Expanded - Hussar. -->
+	<!-- RimWorld 1.7.5026+ applies patch files in file-name order, not loadFolders order: this file must sort after StrongerEnemies_VREHussar_VFEEmpire.xml, which adds the Uhlan weight replaced here. -->
 
 	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/PawnKindDef[defName="TMM_Deserter_Siegebreaker" or defName="TMM_Deserter_Sarcophagus" or defName="TMM_Deserter_Brute"]</xpath>

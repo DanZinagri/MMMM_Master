@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!--
+		Every other xenotype with one of the B&amp;S aging genes retired in VanillaRacesExpandedPigskin.xml takes the VRE Pigskin gene
+		instead (removed where it already has it). Until 2026-12-02 this sat in the BSYokai folder and needed B&amp;S Yokai.
+		Must run after all the other VRE Pigskin files, which swap single xenotypes: RimWorld 1.7.5026+ applies patch files in
+		file-name order, hence the Z; earlier builds apply the first listed load folder last, hence its place in loadFolders.xml.
+		Folder gated on vanillaracesexpanded.pigskin and RedMattis.BigSmall.Core.
+	-->
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/XenotypeDef[genes/li[text()="VRE_SlowAging"]]/genes/li[text()="BS_VerySlowAging"]</xpath>
+		<match Class="PatchOperationRemove">
+			<xpath>Defs/XenotypeDef[genes/li[text()="VRE_SlowAging"]]/genes/li[text()="BS_VerySlowAging"]</xpath>
+		</match>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/XenotypeDef/genes/li[text()="BS_VerySlowAging"]</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/XenotypeDef/genes/li[text()="BS_VerySlowAging"]</xpath>
+			<value>
+				<li>VRE_SlowAging</li>
+			</value>
+		</match>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/XenotypeDef[genes/li[text()="VRE_SlowAging"]]/genes/li[text()="BS_SlowAging"]</xpath>
+		<match Class="PatchOperationRemove">
+			<xpath>Defs/XenotypeDef[genes/li[text()="VRE_SlowAging"]]/genes/li[text()="BS_SlowAging"]</xpath>
+		</match>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/XenotypeDef/genes/li[text()="BS_SlowAging"]</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/XenotypeDef/genes/li[text()="BS_SlowAging"]</xpath>
+			<value>
+				<li>VRE_SlowAging</li>
+			</value>
+		</match>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/XenotypeDef[genes/li[text()="VRE_FastAging"]]/genes/li[text()="BS_FastAging"]</xpath>
+		<match Class="PatchOperationRemove">
+			<xpath>Defs/XenotypeDef[genes/li[text()="VRE_FastAging"]]/genes/li[text()="BS_FastAging"]</xpath>
+		</match>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/XenotypeDef/genes/li[text()="BS_FastAging"]</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/XenotypeDef/genes/li[text()="BS_FastAging"]</xpath>
+			<value>
+				<li>VRE_FastAging</li>
+			</value>
+		</match>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/XenotypeDef[genes/li[text()="VRE_RapidAging"]]/genes/li[text()="BS_VeryFastAging"]</xpath>
+		<match Class="PatchOperationRemove">
+			<xpath>Defs/XenotypeDef[genes/li[text()="VRE_RapidAging"]]/genes/li[text()="BS_VeryFastAging"]</xpath>
+		</match>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/XenotypeDef/genes/li[text()="BS_VeryFastAging"]</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/XenotypeDef/genes/li[text()="BS_VeryFastAging"]</xpath>
+			<value>
+				<li>VRE_RapidAging</li>
+			</value>
+		</match>
+	</Operation>
+
+</Patch>
