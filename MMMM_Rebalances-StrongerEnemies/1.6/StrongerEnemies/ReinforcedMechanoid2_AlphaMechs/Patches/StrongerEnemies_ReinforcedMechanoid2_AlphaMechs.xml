@@ -2,6 +2,7 @@
 <Patch>
 
 	<!-- Split from 1.6/Patches/StrongerEnemies.xml: the operations that also need Mlie.ReinforcedMechanoid2 and Alpha Mechs. -->
+	<!-- RimWorld 1.7.5026+ applies patch files in file-name order, not loadFolders order: this file must sort after StrongerEnemies_AlphaMechs.xml, whose wave escort lists it edits. -->
 
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/BossgroupDef[defName="AM_BossGroupDefInfernus"]/waves/li[position()=2]/escorts/AM_Mech_Munifex</xpath>
