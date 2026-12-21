@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<!--
+		Dubs Bad Hygiene mosaic tiles for the stones Alpha Biomes, Odyssey, Alpha Memes and Gulden Biome add.
+		DBH itself only defines mosaic tiles for the five vanilla stones and generates none, so without these those
+		stones get no mosaic tile.
+		This folder only loads when Dubs Bad Hygiene is active (see loadFolders.xml). Each tile carries a MayRequire for
+		the mod that supplies its blocks; RimWorld honours MayRequire on top-level defs, so a tile whose mod is absent
+		is simply skipped.
+		Cost (4 blocks) and colours follow DBH's own tiles and the colours this mod already uses for each stone.
+		Checked against the workshop folder: only Medieval Overhaul (clay) and Ultimate Concrete Patcher (concrete) add
+		DBH mosaic variants, so none of this duplicates another mod.
+		Keep the TMM_DBH_* defNames: they are saved into maps as terrain.
+	-->
+
+	<TerrainDef MayRequire="sarg.alphabiomes" ParentName="DBHMosaicBase">
+		<defName>TMM_DBH_MosaicRoseQuartz</defName>
+		<label>rose quartz mosaic tile</label>
+		<color>(110,75,75)</color>
+		<costList>
+			<GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+		</costList>
+	</TerrainDef>
+
+	<TerrainDef MayRequire="sarg.alphabiomes" ParentName="DBHMosaicBase">
+		<defName>TMM_DBH_MosaicCragstone</defName>
+		<label>cragstone mosaic tile</label>
+		<color>(36,35,40)</color>
+		<costList>
+			<AB_BlocksCragstone>4</AB_BlocksCragstone>
+		</costList>
+	</TerrainDef>
+
+	<TerrainDef MayRequire="sarg.alphabiomes" ParentName="DBHMosaicBase">
+		<defName>TMM_DBH_MosaicOnyxglass</defName>
+		<label>onyxglass mosaic tile</label>
+		<color>(50,50,50)</color>
+		<costList>
+			<AB_BlocksObsidian>4</AB_BlocksObsidian>
+		</costList>
+	</TerrainDef>
+
+	<TerrainDef MayRequire="sarg.alphabiomes" ParentName="DBHMosaicBase">
+		<defName>TMM_DBH_MosaicMudstone</defName>
+		<label>mudstone mosaic tile</label>
+		<color>(41,35,31)</color>
+		<costList>
+			<AB_BlocksMudstone>4</AB_BlocksMudstone>
+		</costList>
+	</TerrainDef>
+
+	<TerrainDef MayRequire="Ludeon.RimWorld.Odyssey" ParentName="DBHMosaicBase">
+		<defName>TMM_DBH_MosaicVacstone</defName>
+		<label>vacstone mosaic tile</label>
+		<color>(115,106,98)</color>
+		<costList>
+			<BlocksVacstone>4</BlocksVacstone>
+		</costList>
+	</TerrainDef>
+
+	<TerrainDef MayRequire="Sarg.AlphaMemes" ParentName="DBHMosaicBase">
+		<defName>TMM_DBH_MosaicPristineLimestone</defName>
+		<label>pristine limestone mosaic tile</label>
+		<color>(170,157,125)</color>
+		<costList>
+			<AM_BlocksPristineLimestone>4</AM_BlocksPristineLimestone>
+		</costList>
+	</TerrainDef>
+
+	<TerrainDef MayRequire="pphhyy.guldennew" ParentName="DBHMosaicBase">
+		<defName>TMM_DBH_MosaicAurelianStone</defName>
+		<label>aurelian stone mosaic tile</label>
+		<color>(174,154,118)</color>
+		<costList>
+			<BlocksAurelianStone>4</BlocksAurelianStone>
+		</costList>
+	</TerrainDef>
+
+</Defs>

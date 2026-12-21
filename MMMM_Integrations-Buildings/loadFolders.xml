@@ -41,6 +41,7 @@
 		<li IfModActive="VanillaExpanded.VPsycastsE">1.6/Mods/VanillaPsycastsExpanded</li>
 		<li IfModActive="vanillaquestsexpanded.ancients">1.6/Mods/VanillaQuestsExpandedAncients</li>
 		<li IfModActive="erin.japanesefurniture">1.6/Mods/ErinsJapaneseFurniture</li>
+		<li IfModActive="Dubwise.DubsBadHygiene">1.6/Mods/DubsBadHygiene</li>
 		<li IfModActiveAll="XMB.AncientUrbanrUins.MO,VanillaExpanded.VFESpacer">1.6/Mods/AncientUrbanRuins/VFurnESpacerModule</li>
 		<li IfModActiveAll="XMB.AncientUrbanrUins.MO,sarg.alphacrafts">1.6/Mods/AncientUrbanRuins/AlphaCrafts</li>
 		<li IfModActive="XMB.AncientUrbanrUins.MO">1.6/Mods/AncientUrbanRuins</li>
@@ -102,6 +103,7 @@
 		<li IfModActive="VanillaExpanded.VPsycastsE">1.7/Mods/VanillaPsycastsExpanded</li>
 		<li IfModActive="vanillaquestsexpanded.ancients">1.7/Mods/VanillaQuestsExpandedAncients</li>
 		<li IfModActive="erin.japanesefurniture">1.7/Mods/ErinsJapaneseFurniture</li>
+		<li IfModActive="Dubwise.DubsBadHygiene">1.7/Mods/DubsBadHygiene</li>
 		<li IfModActiveAll="XMB.AncientUrbanrUins.MO,VanillaExpanded.VFESpacer">1.7/Mods/AncientUrbanRuins/VFurnESpacerModule</li>
 		<li IfModActiveAll="XMB.AncientUrbanrUins.MO,sarg.alphacrafts">1.7/Mods/AncientUrbanRuins/AlphaCrafts</li>
 		<li IfModActive="XMB.AncientUrbanrUins.MO">1.7/Mods/AncientUrbanRuins</li>

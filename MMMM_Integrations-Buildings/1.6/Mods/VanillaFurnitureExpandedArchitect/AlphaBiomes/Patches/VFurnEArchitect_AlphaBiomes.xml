@@ -2,7 +2,7 @@
 <Patch>
 
 	<!--
-		Cobblestone and polished stone floors (Vanilla Furniture Expanded - Architect) for stone types the mod does not
+		Cobblestone floors, polished stone floors and stone slabs (Vanilla Furniture Expanded - Architect) for stone types the mod does not
 		cover: cragstone, mudstone, onyxglass and rose quartz (Alpha Biomes), pristine limestone (Alpha Memes) and
 		vacstone (Odyssey).
 		This folder only loads when VFE - Architect is active (see loadFolders.xml); each block sits in a subfolder gated on the mod its stone comes from, which also keeps the costList from referencing a missing ThingDef.
@@ -77,6 +77,38 @@
 				<color>(41,35,31)</color>
 				<costList>
 					<AB_BlocksMudstone>4</AB_BlocksMudstone>
+				</costList>
+			</TerrainDef>
+			<TerrainDef ParentName="StoneSlabsBase">
+				<defName>TMM_VFEArch_SlabsRoseQuartz</defName>
+				<label>rose quartz slabs</label>
+				<color>(110,75,75)</color>
+				<costList>
+					<GU_BlocksRoseQuartz>8</GU_BlocksRoseQuartz>
+				</costList>
+			</TerrainDef>
+			<TerrainDef ParentName="StoneSlabsBase">
+				<defName>TMM_VFEArch_SlabsCragstone</defName>
+				<label>cragstone slabs</label>
+				<color>(36,35,40)</color>
+				<costList>
+					<AB_BlocksCragstone>8</AB_BlocksCragstone>
+				</costList>
+			</TerrainDef>
+			<TerrainDef ParentName="StoneSlabsBase">
+				<defName>TMM_VFEArch_SlabsOnyxglass</defName>
+				<label>onyxglass slabs</label>
+				<color>(50,50,50)</color>
+				<costList>
+					<AB_BlocksObsidian>8</AB_BlocksObsidian>
+				</costList>
+			</TerrainDef>
+			<TerrainDef ParentName="StoneSlabsBase">
+				<defName>TMM_VFEArch_SlabsMudstone</defName>
+				<label>mudstone slabs</label>
+				<color>(41,35,31)</color>
+				<costList>
+					<AB_BlocksMudstone>8</AB_BlocksMudstone>
 				</costList>
 			</TerrainDef>
 		</value>

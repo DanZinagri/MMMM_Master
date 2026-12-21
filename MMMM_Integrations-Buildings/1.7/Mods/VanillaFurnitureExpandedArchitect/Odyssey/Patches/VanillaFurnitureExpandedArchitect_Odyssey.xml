@@ -23,6 +23,14 @@
 					<BlocksVacstone>4</BlocksVacstone>
 				</costList>
 			</TerrainDef>
+			<TerrainDef ParentName="StoneSlabsBase">
+				<defName>TMM_VFEArch_SlabsVacstone</defName>
+				<label>vacstone slabs</label>
+				<color>(115,106,98)</color>
+				<costList>
+					<BlocksVacstone>8</BlocksVacstone>
+				</costList>
+			</TerrainDef>
 		</value>
 	</Operation>
 

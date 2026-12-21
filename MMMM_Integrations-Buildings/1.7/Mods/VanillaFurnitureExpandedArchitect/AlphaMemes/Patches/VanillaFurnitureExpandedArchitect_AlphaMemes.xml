@@ -23,6 +23,14 @@
 					<AM_BlocksPristineLimestone>4</AM_BlocksPristineLimestone>
 				</costList>
 			</TerrainDef>
+			<TerrainDef ParentName="StoneSlabsBase">
+				<defName>TMM_VFEArch_SlabsPristineLimestone</defName>
+				<label>pristine limestone slabs</label>
+				<color>(170,157,125)</color>
+				<costList>
+					<AM_BlocksPristineLimestone>8</AM_BlocksPristineLimestone>
+				</costList>
+			</TerrainDef>
 		</value>
 	</Operation>
 
